@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "combinemod",
+  "version": "${version}",
+  "name": "Combine",
+  "description": "/combine <player1> <player2> merges two players into one. Player 1 moves and looks, player 2 handles inventory, hotbar and clicks. Roles swap every minute.",
+  "authors": [],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.combinemod.CombineMod"],
+    "client": ["com.combinemod.CombineClient"]
+  },
+  "mixins": ["combinemod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

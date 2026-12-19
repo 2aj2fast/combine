@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.combinemod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MouseMixin",
+    "ClientInteractionManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
